@@ -1,0 +1,29 @@
+{
+    "notes": [
+        {
+            "note": "Design Decisions",
+            "description": [
+                "Placed a carousel in the Home component for a stronger visual first impression",
+                "Based the Services component layout on a reference design",
+                "Added a background to the logo to improve visibility and contrast",
+                "Applied animations to remaining components for a more dynamic feel"
+            ]
+        },
+        {
+            "note": "What I improved",
+            "description": [
+                "Added animations across multiple components",
+                "Maintained a consistent blue theme throughout the UI",
+                "Replaced navigation bar with a hamburger menu for better mobile experience"
+            ]
+        },
+        {
+            "note": "AI tools used",
+            "description": [
+                "Used Claude, ChatGPT, and GitHub Copilot for idea generation and code assistance",
+                "Refined and customized the generated code manually to better match the design vision",
+                "Ensured final implementation was personalized and not purely AI-generated"
+            ]
+        }
+    ]
+}
